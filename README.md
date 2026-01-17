@@ -31,9 +31,11 @@ git clone https://github.com/GeorgeLucian92/movie-library-manager.git
 cd movie-library-manager
 ```
 ### 2. Run the application
-python main.py
 ```bash
+python main.py
+```
 📁 Project Structure
+```bash
 movie-library-manager/
 │
 ├── main.py
@@ -43,11 +45,8 @@ movie-library-manager/
 ├── data/
 │   └── movies.json
 │
-├── src/
-│   ├── movie.py
-│   ├── library.py
-│   └── storage.py
-│
-└── screenshots/
-    └── demo.png
+└── src/
+    ├── movie.py
+    ├── library.py
+    └── storage.py
 ```
