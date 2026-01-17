@@ -29,10 +29,10 @@ professional project structure suitable for junior roles.
 ```bash
 git clone https://github.com/GeorgeLucian92/movie-library-manager.git
 cd movie-library-manager
-
+```
 ### 2. Run the application
 python main.py
-
+```bash
 📁 Project Structure
 movie-library-manager/
 │
@@ -50,3 +50,4 @@ movie-library-manager/
 │
 └── screenshots/
     └── demo.png
+```
